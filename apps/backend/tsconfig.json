@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                      // Modern Node.js supports ES2020 features
+    "module": "CommonJS",                    // Node.js default module system
+    "lib": ["ES2020"],                       // ES2020 standard library features
+    "outDir": "dist",                        // Emit compiled JS here
+    "rootDir": "src",                        // Source code folder
+    "strict": true,                         // Enable all strict type-checking options
+    "esModuleInterop": true,                 // For smooth default imports of CommonJS modules
+    "skipLibCheck": true,                    // Skip type-check for dependencies
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "moduleResolution": "node",              // Node style module resolution
+    "noEmit": false,                         // We want to emit JS files for backend runtime
+    "isolatedModules": false,                  // Not required for backend transpile + run
+    "types": ["node", "ws"]
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}
+
